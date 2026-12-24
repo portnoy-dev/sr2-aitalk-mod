@@ -1,0 +1,5 @@
+# Runtime: Python 3.9+, standard library only (no third-party packages).
+# The agent reads API keys from .env or environment variables.
+
+# Tests:
+pytest>=7.0

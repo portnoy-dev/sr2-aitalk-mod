@@ -1,0 +1,30 @@
+BV ^{
+    OnLoad ^{
+        AITalkStart ^{
+            01=if(IsScriptActive('Mod_AITalk') == 0)
+            02 ^{
+                01=ScriptRun(ShipStar(Player()), GetShipPlanet(Player()), 'Mod_AITalk');
+            }
+        }
+    }
+}
+Data ^{
+    Script ^{
+        Mod_AITalk=1,Script.Mod_AITalk
+    }
+    ScriptLibs ^{
+        AITalk ^{
+            LLM_Ask=str,LLM_Ask,str
+            LLM_Input=str,LLM_Input,str
+            LLM_Chat=str,LLM_Chat,str
+            LLM_Decide=str,LLM_Decide,str
+            LLM_Ping=int,LLM_Ping
+            LLM_NewStamp=int,LLM_NewStamp
+            LLM_Action=str,LLM_Action,str
+            LLM_Ack=str,LLM_Ack,str
+            LLM_Reset=void,LLM_Reset
+            Path=Mods\Tweaks\AITalk\DATA\AITalk.dll
+        }
+        Mod_AITalk=AITalk
+    }
+}

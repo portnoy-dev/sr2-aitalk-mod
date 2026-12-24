@@ -1,0 +1,10 @@
+{
+  "drives": {
+    "peleng": { "survival_drive": 0.6, "anti_dominator_drive": 0.4 },
+    "maloc": { "survival_drive": 0.4, "anti_dominator_drive": 0.7 },
+    "human": { "survival_drive": 0.5, "anti_dominator_drive": 0.5 },
+    "faeyan": { "survival_drive": 0.5, "anti_dominator_drive": 0.5 },
+    "gaal": { "survival_drive": 0.3, "anti_dominator_drive": 0.6 },
+    "dominator": { "survival_drive": 0.2, "anti_dominator_drive": 0.1 }
+  }
+}

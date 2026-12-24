@@ -1,0 +1,11 @@
+LIBRARY AITalk
+EXPORTS
+    LLM_Ask=_LLM_Ask
+    LLM_Ping=_LLM_Ping
+    LLM_Reset=_LLM_Reset
+    LLM_Input=_LLM_Input
+    LLM_Chat=_LLM_Chat
+    LLM_Decide=_LLM_Decide
+    LLM_NewStamp=_LLM_NewStamp
+    LLM_Action=_LLM_Action
+    LLM_Ack=_LLM_Ack

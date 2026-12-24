@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AITalk project local files
+.env.*
+!.env.example
+agent/memory/
+agent/logs/
+agent/overrides.json
+*.bak*
+*.tmp
+src/native/test_host.exe

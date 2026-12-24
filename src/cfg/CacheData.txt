@@ -1,0 +1,3 @@
+Script ^{
+    Mod_AITalk=Mods\Tweaks\AITalk\DATA\Script\Mod_AITalk.scr
+}
