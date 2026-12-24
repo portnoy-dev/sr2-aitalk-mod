@@ -1,5 +1,3 @@
-# sr2-aitalk-mod
-AI/LLM integration mod for Space Rangers 2
 # SR2 AITalk Mod
 
 AI/LLM integration mod for **Space Rangers HD: Revolution**.
